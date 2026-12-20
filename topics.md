@@ -759,6 +759,7 @@
 
 ## macos 
 
+- [theMackabu/utop](https://github.com/theMackabu/utop) - A fast activity monitor for macOS, built with GPUI.
 - [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers
 - [vicinaehq/vicinae](https://github.com/vicinaehq/vicinae) - A focused launcher for your desktop - native, fast, extensible
 - [WerWolv/ImHex](https://github.com/WerWolv/ImHex) - 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.
@@ -1096,6 +1097,7 @@
 
 ## rust 
 
+- [theMackabu/utop](https://github.com/theMackabu/utop) - A fast activity monitor for macOS, built with GPUI.
 - [warp-tech/warpgate](https://github.com/warp-tech/warpgate) - Fully transparent SSH, HTTPS, Kubernetes, database and RDP/VNC bastion/PAM that doesn't need additional client-side software
 - [tinybrowser-dev/tinybrowser](https://github.com/tinybrowser-dev/tinybrowser) - A pretty tiny browser you can embed anywhere.
 - [rayfish/rayfish](https://github.com/rayfish/rayfish) - Peer-to-peer mesh VPN over iroh. Connect computers, phones, and servers without an account or control server.
