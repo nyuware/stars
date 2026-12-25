@@ -271,6 +271,7 @@
 
 ## Rust 
 
+- [RustXNG/RustXNG](https://github.com/RustXNG/RustXNG) - Self-hosted metasearch and grounding engine for AI agents, based on SearXNG. Rust, JSON API, optional page text.
 - [DefGuard/defguard](https://github.com/DefGuard/defguard) - Zero-Trust access management with true WireGuard® 2FA/MFA
 - [sai2fast/zword](https://github.com/sai2fast/zword) - The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
 - [stencil-hq/tern](https://github.com/stencil-hq/tern) - ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
