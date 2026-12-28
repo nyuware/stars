@@ -460,6 +460,7 @@
 
 ## docker 
 
+- [samuelloranger/labby](https://github.com/samuelloranger/labby) - Self-hosted homelab dashboard: Widgets, live Docker stats, and real-time SSE updates. Built with Svelte + Bun.
 - [manasseh-fikadu/bield](https://github.com/manasseh-fikadu/bield) - A simple, self-hosted control plane for every machine on your tailnet.
 - [Ozark-Connect/NetworkOptimizer](https://github.com/Ozark-Connect/NetworkOptimizer) - Self-hosted optimization, monitoring (NMS), and security audit tool for UniFi Networks. Includes Wi-Fi Optimizer for wireless health scoring and channel optimization, advanced DNS/VLAN/firewall securi
 - [libracoder/kiri](https://github.com/libracoder/kiri) - Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and built-in HTTPS sharing.
@@ -693,7 +694,7 @@
 
 ## javascript 
 
-- [tiagozip/cap](https://github.com/tiagozip/cap) - The open-source, privacy-friendly CAPTCHA you host yourself. Bots and AI agents out, people in.
+- [tiagozip/cap](https://github.com/tiagozip/cap) - the open-source, privacy-friendly CAPTCHA you host yourself. bots and AI agents out, people in.
 - [iii-hq/iii](https://github.com/iii-hq/iii) - Effortlessly compose, extend, observe, discover, and react to every service in real-time for the first time ever.
 - [mprimi/portable-secret](https://github.com/mprimi/portable-secret) - Better privacy without special software
 - [outline/outline](https://github.com/outline/outline) - The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.
@@ -904,6 +905,7 @@
 
 ## others 
 
+- [fursonek/smooth](https://github.com/fursonek/smooth) - A bar, home panel, Start and window switcher for Windows 11, written in Rust
 - [sai2fast/zword](https://github.com/sai2fast/zword) - The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
 - [Niko1221/Strata](https://github.com/Niko1221/Strata) - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 - [calvindotnow/sshpick](https://github.com/calvindotnow/sshpick) - Quick SSH session tool
@@ -1223,6 +1225,7 @@
 
 ## self-hosted 
 
+- [samuelloranger/labby](https://github.com/samuelloranger/labby) - Self-hosted homelab dashboard: Widgets, live Docker stats, and real-time SSE updates. Built with Svelte + Bun.
 - [RustXNG/RustXNG](https://github.com/RustXNG/RustXNG) - Self-hosted metasearch and grounding engine for AI agents, based on SearXNG. Rust, JSON API, optional page text.
 - [manasseh-fikadu/bield](https://github.com/manasseh-fikadu/bield) - A simple, self-hosted control plane for every machine on your tailnet.
 - [Ozark-Connect/NetworkOptimizer](https://github.com/Ozark-Connect/NetworkOptimizer) - Self-hosted optimization, monitoring (NMS), and security audit tool for UniFi Networks. Includes Wi-Fi Optimizer for wireless health scoring and channel optimization, advanced DNS/VLAN/firewall securi
@@ -1298,6 +1301,7 @@
 
 ## svelte 
 
+- [samuelloranger/labby](https://github.com/samuelloranger/labby) - Self-hosted homelab dashboard: Widgets, live Docker stats, and real-time SSE updates. Built with Svelte + Bun.
 - [manasseh-fikadu/bield](https://github.com/manasseh-fikadu/bield) - A simple, self-hosted control plane for every machine on your tailnet.
 - [altcha-org/altcha](https://github.com/altcha-org/altcha) - GDPR, WCAG 2.2 AA, and EAA compliant, self-hosted CAPTCHA alternative with PoW mechanism.
 - [VERT-sh/VERT](https://github.com/VERT-sh/VERT) - The next-generation file converter. Open source, fully local* and free forever.
